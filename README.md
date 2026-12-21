@@ -47,35 +47,42 @@ You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plu
 
 ```js
 // eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+import reactX from "eslint-plugin-react-x";
+import reactDom from "eslint-plugin-react-dom";
 
 export default defineConfig([
-  globalIgnores(['dist']),
+  globalIgnores(["dist"]),
   {
-    files: ['**/*.{ts,tsx}'],
+    files: ["**/*.{ts,tsx}"],
     extends: [
       // Other configs...
       // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
+      reactX.configs["recommended-typescript"],
       // Enable lint rules for React DOM
       reactDom.configs.recommended,
     ],
     languageOptions: {
       parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
+        project: ["./tsconfig.node.json", "./tsconfig.app.json"],
         tsconfigRootDir: import.meta.dirname,
       },
       // other options...
     },
   },
-])
-
+]);
+```
 
 ## Макет проекта
 
 [Junior · Light Mode](https://www.figma.com/design/8LwC5T3jijvT7ZnE1gLZw8/Juniors-Bootcamp-UI-kit-Copy?node-id=40001233-9098)
 
 - [Расчёт](https://www.figma.com/design/8LwC5T3jijvT7ZnE1gLZw8/Juniors-Bootcamp-UI-kit-Copy?node-id=40001233-9251)
+- [Размер посылки — Примерные](https://www.figma.com/design/8LwC5T3jijvT7ZnE1gLZw8/Juniors-Bootcamp-UI-kit-Copy?node-id=40001333-1022)
+- [Размер посылки — Точные](https://www.figma.com/design/8LwC5T3jijvT7ZnE1gLZw8/Juniors-Bootcamp-UI-kit-Copy?node-id=40001333-1150)
+- [Шаг 1](https://www.figma.com/design/8LwC5T3jijvT7ZnE1gLZw8/Juniors-Bootcamp-UI-kit-Copy?node-id=40001233-9227)
 
-```
+## Запуск проекта
+
+1. Установить зависимости — `npm install`.
+2. Запустить проект — `npm run dev`.
+3. Открыть адрес Local в браузере.
