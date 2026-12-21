@@ -1,323 +1,471 @@
 :root {
-    /* Colors → Primitives colors */
+  /* Colors → Primitives colors */
 
-    --neutral-50: #fbfbfb; /* Colors → Primitives colors → Neutral 50 */
-    --neutral-100: #f5f5f5; /* Colors → Primitives colors → Neutral 100 */
-    --neutral-200: #f3f3f3; /* Colors → Primitives colors → Neutral 200 */
-    --neutral-300: #ebebeb; /* Colors → Primitives colors → Neutral 300 */
-    --neutral-400: #d4d4d4; /* Colors → Primitives colors → Neutral 400 */
-    --neutral-500: #c2c2c2; /* Colors → Primitives colors → Neutral 500 */
-    --neutral-600: #b7b7b7; /* Colors → Primitives colors → Neutral 600 */
-    --neutral-700: #969696; /* Colors → Primitives colors → Neutral 700 */
-    --neutral-800: #2e2e2e; /* Colors → Primitives colors → Neutral 800 */
-    --neutral-900: #0b0b0b; /* Colors → Primitives colors → Neutral 900 */
+  --neutral-50: #fbfbfb; /* Colors → Primitives colors → Neutral 50 */
+  --neutral-100: #f5f5f5; /* Colors → Primitives colors → Neutral 100 */
+  --neutral-200: #f3f3f3; /* Colors → Primitives colors → Neutral 200 */
+  --neutral-300: #ebebeb; /* Colors → Primitives colors → Neutral 300 */
+  --neutral-400: #d4d4d4; /* Colors → Primitives colors → Neutral 400 */
+  --neutral-500: #c2c2c2; /* Colors → Primitives colors → Neutral 500 */
+  --neutral-600: #b7b7b7; /* Colors → Primitives colors → Neutral 600 */
+  --neutral-700: #969696; /* Colors → Primitives colors → Neutral 700 */
+  --neutral-800: #2e2e2e; /* Colors → Primitives colors → Neutral 800 */
+  --neutral-900: #0b0b0b; /* Colors → Primitives colors → Neutral 900 */
 
-    --red-50: #fef2f2; /* Colors → Primitives colors → Red 50 */
-    --red-100: #ffe2e2; /* Colors → Primitives colors → Red 100 */
-    --red-200: #fecaca; /* Colors → Primitives colors → Red 200 */
-    --red-300: #fca5a5; /* Colors → Primitives colors → Red 300 */
-    --red-400: #f87171; /* Colors → Primitives colors → Red 400 */
-    --red-500: #ef4444; /* Colors → Primitives colors → Red 500 */
-    --red-600: #dc2626; /* Colors → Primitives colors → Red 600 */
-    --red-700: #b91c1c; /* Colors → Primitives colors → Red 700 */
-    --red-800: #991b1b; /* Colors → Primitives colors → Red 800 */
-    --red-900: #7f1d1d; /* Colors → Primitives colors → Red 900 */
+  --red-50: #fef2f2; /* Colors → Primitives colors → Red 50 */
+  --red-100: #ffe2e2; /* Colors → Primitives colors → Red 100 */
+  --red-200: #fecaca; /* Colors → Primitives colors → Red 200 */
+  --red-300: #fca5a5; /* Colors → Primitives colors → Red 300 */
+  --red-400: #f87171; /* Colors → Primitives colors → Red 400 */
+  --red-500: #ef4444; /* Colors → Primitives colors → Red 500 */
+  --red-600: #dc2626; /* Colors → Primitives colors → Red 600 */
+  --red-700: #b91c1c; /* Colors → Primitives colors → Red 700 */
+  --red-800: #991b1b; /* Colors → Primitives colors → Red 800 */
+  --red-900: #7f1d1d; /* Colors → Primitives colors → Red 900 */
 
-    --orange-50: #fff7ed; /* Colors → Primitives colors → Orange 50 */
-    --orange-100: #ffedd5; /* Colors → Primitives colors → Orange 100 */
-    --orange-200: #fed7aa; /* Colors → Primitives colors → Orange 200 */
-    --orange-300: #fdba74; /* Colors → Primitives colors → Orange 300 */
-    --orange-400: #fb923c; /* Colors → Primitives colors → Orange 400 */
-    --orange-500: #f97316; /* Colors → Primitives colors → Orange 500 */
-    --orange-600: #f14e1d; /* Colors → Primitives colors → Orange 600 */
-    --orange-700: #c2410c; /* Colors → Primitives colors → Orange 700 */
-    --orange-800: #9a3412; /* Colors → Primitives colors → Orange 800 */
-    --orange-900: #7c2d12; /* Colors → Primitives colors → Orange 900 */
+  --orange-50: #fff7ed; /* Colors → Primitives colors → Orange 50 */
+  --orange-100: #ffedd5; /* Colors → Primitives colors → Orange 100 */
+  --orange-200: #fed7aa; /* Colors → Primitives colors → Orange 200 */
+  --orange-300: #fdba74; /* Colors → Primitives colors → Orange 300 */
+  --orange-400: #fb923c; /* Colors → Primitives colors → Orange 400 */
+  --orange-500: #f97316; /* Colors → Primitives colors → Orange 500 */
+  --orange-600: #f14e1d; /* Colors → Primitives colors → Orange 600 */
+  --orange-700: #c2410c; /* Colors → Primitives colors → Orange 700 */
+  --orange-800: #9a3412; /* Colors → Primitives colors → Orange 800 */
+  --orange-900: #7c2d12; /* Colors → Primitives colors → Orange 900 */
 
-    --yellow-50: #fefce8; /* Colors → Primitives colors → Yellow 50 */
-    --yellow-100: #fef9c3; /* Colors → Primitives colors → Yellow 100 */
-    --yellow-200: #fef08a; /* Colors → Primitives colors → Yellow 200 */
-    --yellow-300: #ffdd00; /* Colors → Primitives colors → Yellow 300 */
-    --yellow-400: #facc15; /* Colors → Primitives colors → Yellow 400 */
-    --yellow-500: #eab308; /* Colors → Primitives colors → Yellow 500 */
-    --yellow-600: #ca8a04; /* Colors → Primitives colors → Yellow 600 */
-    --yellow-700: #a16207; /* Colors → Primitives colors → Yellow 700 */
-    --yellow-800: #854d0e; /* Colors → Primitives colors → Yellow 800 */
-    --yellow-900: #713f12; /* Colors → Primitives colors → Yellow 900 */
+  --yellow-50: #fefce8; /* Colors → Primitives colors → Yellow 50 */
+  --yellow-100: #fef9c3; /* Colors → Primitives colors → Yellow 100 */
+  --yellow-200: #fef08a; /* Colors → Primitives colors → Yellow 200 */
+  --yellow-300: #ffdd00; /* Colors → Primitives colors → Yellow 300 */
+  --yellow-400: #facc15; /* Colors → Primitives colors → Yellow 400 */
+  --yellow-500: #eab308; /* Colors → Primitives colors → Yellow 500 */
+  --yellow-600: #ca8a04; /* Colors → Primitives colors → Yellow 600 */
+  --yellow-700: #a16207; /* Colors → Primitives colors → Yellow 700 */
+  --yellow-800: #854d0e; /* Colors → Primitives colors → Yellow 800 */
+  --yellow-900: #713f12; /* Colors → Primitives colors → Yellow 900 */
 
-    --violet-50: #f5f3ff; /* Colors → Primitives colors → Violet 50 */
-    --violet-100: #ede9fe; /* Colors → Primitives colors → Violet 100 */
-    --violet-200: #ddd6fe; /* Colors → Primitives colors → Violet 200 */
-    --violet-300: #c4b5fd; /* Colors → Primitives colors → Violet 300 */
-    --violet-400: #a78bfa; /* Colors → Primitives colors → Violet 400 */
-    --violet-500: #8b5cf6; /* Colors → Primitives colors → Violet 500 */
-    --violet-600: #7c3aed; /* Colors → Primitives colors → Violet 600 */
-    --violet-700: #6d28d9; /* Colors → Primitives colors → Violet 700 */
-    --violet-800: #5b21b6; /* Colors → Primitives colors → Violet 800 */
-    --violet-900: #4c1d95; /* Colors → Primitives colors → Violet 900 */
+  --violet-50: #f5f3ff; /* Colors → Primitives colors → Violet 50 */
+  --violet-100: #ede9fe; /* Colors → Primitives colors → Violet 100 */
+  --violet-200: #ddd6fe; /* Colors → Primitives colors → Violet 200 */
+  --violet-300: #c4b5fd; /* Colors → Primitives colors → Violet 300 */
+  --violet-400: #a78bfa; /* Colors → Primitives colors → Violet 400 */
+  --violet-500: #8b5cf6; /* Colors → Primitives colors → Violet 500 */
+  --violet-600: #7c3aed; /* Colors → Primitives colors → Violet 600 */
+  --violet-700: #6d28d9; /* Colors → Primitives colors → Violet 700 */
+  --violet-800: #5b21b6; /* Colors → Primitives colors → Violet 800 */
+  --violet-900: #4c1d95; /* Colors → Primitives colors → Violet 900 */
 
-    --purple-50: #faf5ff; /* Colors → Primitives colors → Purple 50 */
-    --purple-100: #f3e8ff; /* Colors → Primitives colors → Purple 100 */
-    --purple-200: #e9d5ff; /* Colors → Primitives colors → Purple 200 */
-    --purple-300: #d8b4fe; /* Colors → Primitives colors → Purple 300 */
-    --purple-400: #c084fc; /* Colors → Primitives colors → Purple 400 */
-    --purple-500: #a855f7; /* Colors → Primitives colors → Purple 500 */
-    --purple-600: #9333ea; /* Colors → Primitives colors → Purple 600 */
-    --purple-700: #7e22ce; /* Colors → Primitives colors → Purple 700 */
-    --purple-800: #6b21a8; /* Colors → Primitives colors → Purple 800 */
-    --purple-900: #581c87; /* Colors → Primitives colors → Purple 900 */
+  --purple-50: #faf5ff; /* Colors → Primitives colors → Purple 50 */
+  --purple-100: #f3e8ff; /* Colors → Primitives colors → Purple 100 */
+  --purple-200: #e9d5ff; /* Colors → Primitives colors → Purple 200 */
+  --purple-300: #d8b4fe; /* Colors → Primitives colors → Purple 300 */
+  --purple-400: #c084fc; /* Colors → Primitives colors → Purple 400 */
+  --purple-500: #a855f7; /* Colors → Primitives colors → Purple 500 */
+  --purple-600: #9333ea; /* Colors → Primitives colors → Purple 600 */
+  --purple-700: #7e22ce; /* Colors → Primitives colors → Purple 700 */
+  --purple-800: #6b21a8; /* Colors → Primitives colors → Purple 800 */
+  --purple-900: #581c87; /* Colors → Primitives colors → Purple 900 */
 
-    --pink-50: #fff4fb; /* Colors → Primitives colors → Pink 50 */
-    --pink-100: #ffe8f7; /* Colors → Primitives colors → Pink 100 */
-    --pink-200: #ffcdee; /* Colors → Primitives colors → Pink 200 */
-    --pink-300: #fda8e1; /* Colors → Primitives colors → Pink 300 */
-    --pink-400: #f16cc6; /* Colors → Primitives colors → Pink 400 */
-    --pink-500: #e843b2; /* Colors → Primitives colors → Pink 500 */
-    --pink-600: #e10098; /* Colors → Primitives colors → Pink 600 */
-    --pink-700: #b91584; /* Colors → Primitives colors → Pink 700 */
-    --pink-800: #a21775; /* Colors → Primitives colors → Pink 800 */
-    --pink-900: #81165e; /* Colors → Primitives colors → Pink 900 */
+  --pink-50: #fff4fb; /* Colors → Primitives colors → Pink 50 */
+  --pink-100: #ffe8f7; /* Colors → Primitives colors → Pink 100 */
+  --pink-200: #ffcdee; /* Colors → Primitives colors → Pink 200 */
+  --pink-300: #fda8e1; /* Colors → Primitives colors → Pink 300 */
+  --pink-400: #f16cc6; /* Colors → Primitives colors → Pink 400 */
+  --pink-500: #e843b2; /* Colors → Primitives colors → Pink 500 */
+  --pink-600: #e10098; /* Colors → Primitives colors → Pink 600 */
+  --pink-700: #b91584; /* Colors → Primitives colors → Pink 700 */
+  --pink-800: #a21775; /* Colors → Primitives colors → Pink 800 */
+  --pink-900: #81165e; /* Colors → Primitives colors → Pink 900 */
 
-    --green-50: #f0fdf4; /* Colors → Primitives colors → Green 50 */
-    --green-100: #dcfce7; /* Colors → Primitives colors → Green 100 */
-    --green-200: #bbf7d0; /* Colors → Primitives colors → Green 200 */
-    --green-300: #86efac; /* Colors → Primitives colors → Green 300 */
-    --green-400: #4ade80; /* Colors → Primitives colors → Green 400 */
-    --green-500: #22c55e; /* Colors → Primitives colors → Green 500 */
-    --green-600: #16a34a; /* Colors → Primitives colors → Green 600 */
-    --green-700: #15803d; /* Colors → Primitives colors → Green 700 */
-    --green-800: #166534; /* Colors → Primitives colors → Green 800 */
-    --green-900: #14532d; /* Colors → Primitives colors → Green 900 */
+  --green-50: #f0fdf4; /* Colors → Primitives colors → Green 50 */
+  --green-100: #dcfce7; /* Colors → Primitives colors → Green 100 */
+  --green-200: #bbf7d0; /* Colors → Primitives colors → Green 200 */
+  --green-300: #86efac; /* Colors → Primitives colors → Green 300 */
+  --green-400: #4ade80; /* Colors → Primitives colors → Green 400 */
+  --green-500: #22c55e; /* Colors → Primitives colors → Green 500 */
+  --green-600: #16a34a; /* Colors → Primitives colors → Green 600 */
+  --green-700: #15803d; /* Colors → Primitives colors → Green 700 */
+  --green-800: #166534; /* Colors → Primitives colors → Green 800 */
+  --green-900: #14532d; /* Colors → Primitives colors → Green 900 */
 
-    --olive-olive-50: #f5f7ec; /* Colors → Primitives colors → Olive 50 */
-    --olive-olive-100: #e9efd1; /* Colors → Primitives colors → Olive 100 */
-    --olive-olive-200: #d4e3a0; /* Colors → Primitives colors → Olive 200 */
-    --olive-olive-300: #bfd863; /* Colors → Primitives colors → Olive 300 */
-    --olive-olive-400: #a7c92a; /* Colors → Primitives colors → Olive 400 */
-    --olive-olive-500: #79931a; /* Colors → Primitives colors → Olive 500 */
-    --olive-olive-600: #576f00; /* Colors → Primitives colors → Olive 600 */
-    --olive-olive-700: #3c4b06; /* Colors → Primitives colors → Olive 700 */
-    --olive-olive-800: #2a3502; /* Colors → Primitives colors → Olive 800 */
-    --olive-olive-900: #1a2102; /* Colors → Primitives colors → Olive 900 */
+  --olive-olive-50: #f5f7ec; /* Colors → Primitives colors → Olive 50 */
+  --olive-olive-100: #e9efd1; /* Colors → Primitives colors → Olive 100 */
+  --olive-olive-200: #d4e3a0; /* Colors → Primitives colors → Olive 200 */
+  --olive-olive-300: #bfd863; /* Colors → Primitives colors → Olive 300 */
+  --olive-olive-400: #a7c92a; /* Colors → Primitives colors → Olive 400 */
+  --olive-olive-500: #79931a; /* Colors → Primitives colors → Olive 500 */
+  --olive-olive-600: #576f00; /* Colors → Primitives colors → Olive 600 */
+  --olive-olive-700: #3c4b06; /* Colors → Primitives colors → Olive 700 */
+  --olive-olive-800: #2a3502; /* Colors → Primitives colors → Olive 800 */
+  --olive-olive-900: #1a2102; /* Colors → Primitives colors → Olive 900 */
 
-    --blue-50: #eff6ff; /* Colors → Primitives colors → Blue 50 */
-    --blue-100: #dbeafe; /* Colors → Primitives colors → Blue 100 */
-    --blue-200: #bfdbfe; /* Colors → Primitives colors → Blue 200 */
-    --blue-300: #93c5fd; /* Colors → Primitives colors → Blue 300 */
-    --blue-400: #60a5fa; /* Colors → Primitives colors → Blue 400 */
-    --blue-500: #3b82f6; /* Colors → Primitives colors → Blue 500 */
-    --blue-600: #2563eb; /* Colors → Primitives colors → Blue 600 */
-    --blue-700: #1d4ed8; /* Colors → Primitives colors → Blue 700 */
-    --blue-800: #1e40af; /* Colors → Primitives colors → Blue 800 */
-    --blue-900: #1e3a8a; /* Colors → Primitives colors → Blue 900 */
+  --blue-50: #eff6ff; /* Colors → Primitives colors → Blue 50 */
+  --blue-100: #dbeafe; /* Colors → Primitives colors → Blue 100 */
+  --blue-200: #bfdbfe; /* Colors → Primitives colors → Blue 200 */
+  --blue-300: #93c5fd; /* Colors → Primitives colors → Blue 300 */
+  --blue-400: #60a5fa; /* Colors → Primitives colors → Blue 400 */
+  --blue-500: #3b82f6; /* Colors → Primitives colors → Blue 500 */
+  --blue-600: #2563eb; /* Colors → Primitives colors → Blue 600 */
+  --blue-700: #1d4ed8; /* Colors → Primitives colors → Blue 700 */
+  --blue-800: #1e40af; /* Colors → Primitives colors → Blue 800 */
+  --blue-900: #1e3a8a; /* Colors → Primitives colors → Blue 900 */
 
-    --sky-50: #f0f9ff; /* Colors → Primitives colors → Sky 50 */
-    --sky-100: #e0f2fe; /* Colors → Primitives colors → Sky 100 */
-    --sky-200: #bae6fd; /* Colors → Primitives colors → Sky 200 */
-    --sky-300: #7dd3fc; /* Colors → Primitives colors → Sky 300 */
-    --sky-400: #38bdf8; /* Colors → Primitives colors → Sky 400 */
-    --sky-500: #0ea5e9; /* Colors → Primitives colors → Sky 500 */
-    --sky-600: #0284c7; /* Colors → Primitives colors → Sky 600 */
-    --sky-700: #0369a1; /* Colors → Primitives colors → Sky 700 */
-    --sky-800: #075985; /* Colors → Primitives colors → Sky 800 */
-    --sky-900: #0c4a6e; /* Colors → Primitives colors → Sky 900 */
+  --sky-50: #f0f9ff; /* Colors → Primitives colors → Sky 50 */
+  --sky-100: #e0f2fe; /* Colors → Primitives colors → Sky 100 */
+  --sky-200: #bae6fd; /* Colors → Primitives colors → Sky 200 */
+  --sky-300: #7dd3fc; /* Colors → Primitives colors → Sky 300 */
+  --sky-400: #38bdf8; /* Colors → Primitives colors → Sky 400 */
+  --sky-500: #0ea5e9; /* Colors → Primitives colors → Sky 500 */
+  --sky-600: #0284c7; /* Colors → Primitives colors → Sky 600 */
+  --sky-700: #0369a1; /* Colors → Primitives colors → Sky 700 */
+  --sky-800: #075985; /* Colors → Primitives colors → Sky 800 */
+  --sky-900: #0c4a6e; /* Colors → Primitives colors → Sky 900 */
 
-    /* Colors → Light theme → Semantic colors */
-    --background: var(--neutral-50); /* Light theme → Semantic colors → background */
-    --foreground: var(--neutral-900); /* Light theme → Semantic colors → foreground */
-    --surface: var(--neutral-700); /* Light theme → Semantic colors → surface */
-    --surface-foreground: var(--neutral-100); /* Light theme → Semantic colors → surface-foreground */
-    --primary: var(--neutral-900); /* Light theme → Semantic colors → primary */
-    --primary-hover: var(--neutral-800); /* Light theme → Semantic colors → primary-hover */
-    --primary-foreground: var(--neutral-50); /* Light theme → Semantic colors → primary-foreground */
-    --secondary: var(--neutral-100); /* Light theme → Semantic colors → secondary */
-    --secondary-hover: var(--neutral-200); /* Light theme → Semantic colors → secondary-hover */
-    --secondary-foreground: var(--neutral-900); /* Light theme → Semantic colors → secondary-foreground */
-    --outline: var(--neutral-100); /* Light theme → Semantic colors → outline */
-    --ghost-hover: var(--neutral-100); /* Light theme → Semantic colors → ghost-hover */
-    --ghost-foreground: var(--neutral-900); /* Light theme → Semantic colors → ghost-foreground */
-    --muted: var(--neutral-200); /* Light theme → Semantic colors → muted */
-    --muted-foreground: var(--neutral-600); /* Light theme → Semantic colors → muted-foreground */
-    --accent-primary: var(--yellow-300); /* Light theme → Semantic colors → accent-primary */
-    --accent-primary-hover: var(--yellow-400); /* Light theme → Semantic colors → accent-primary-hover */
-    --accent-secondary: var(--violet-500); /* Light theme → Semantic colors → accent-secondary */
-    --accent-secondary-active: var(--violet-400); /* Light theme → Semantic colors → accent-secondary-active */
-    --accent-tertiary: var(--neutral-900); /* Light theme → Semantic colors → accent-tertiary */
-    --accent-quaternary: var(--orange-600); /* Light theme → Semantic colors → accent-quaternary */
-    --accent-quinary: var(--pink-600); /* Light theme → Semantic colors → accent-quinary */
-    --accent-senary: var(--olive-olive-600); /* Light theme → Semantic colors → accent-senary */
-    --accent-senary-hover: var(--olive-olive-500); /* Light theme → Semantic colors → accent-senary-hover */
-    --accent-septenary: var(--blue-600); /* Light theme → Semantic colors → accent-septenary */
-    --accent-foreground: var(--neutral-900); /* Light theme → Semantic colors → accent-foreground */
-    --destructive-foreground: var(--red-500); /* Light theme → Semantic colors → destructive-foreground */
-    --destructive-background: var(--red-100); /* Light theme → Semantic colors → destructive-background */
-    --border-hard: var(--neutral-900); /* Light theme → Semantic colors → border-hard */
-    --border-soft: var(--neutral-700); /* Light theme → Semantic colors → border-soft */
-    --destructive-border: var(--red-500); /* Light theme → Semantic colors → destructive-border */
-    --ring: var(--neutral-300); /* Light theme → Semantic colors → ring */
-    --ring-error: var(--red-300); /* Light theme → Semantic colors → ring-error */
-    --input: var(--neutral-600); /* Light theme → Semantic colors → input */
+  /* Colors → Light theme → Semantic colors */
+  --background: var(
+    --neutral-50
+  ); /* Light theme → Semantic colors → background */
+  --foreground: var(
+    --neutral-900
+  ); /* Light theme → Semantic colors → foreground */
+  --surface: var(--neutral-700); /* Light theme → Semantic colors → surface */
+  --surface-foreground: var(
+    --neutral-100
+  ); /* Light theme → Semantic colors → surface-foreground */
+  --primary: var(--neutral-900); /* Light theme → Semantic colors → primary */
+  --primary-hover: var(
+    --neutral-800
+  ); /* Light theme → Semantic colors → primary-hover */
+  --primary-foreground: var(
+    --neutral-50
+  ); /* Light theme → Semantic colors → primary-foreground */
+  --secondary: var(
+    --neutral-100
+  ); /* Light theme → Semantic colors → secondary */
+  --secondary-hover: var(
+    --neutral-200
+  ); /* Light theme → Semantic colors → secondary-hover */
+  --secondary-foreground: var(
+    --neutral-900
+  ); /* Light theme → Semantic colors → secondary-foreground */
+  --outline: var(--neutral-100); /* Light theme → Semantic colors → outline */
+  --ghost-hover: var(
+    --neutral-100
+  ); /* Light theme → Semantic colors → ghost-hover */
+  --ghost-foreground: var(
+    --neutral-900
+  ); /* Light theme → Semantic colors → ghost-foreground */
+  --muted: var(--neutral-200); /* Light theme → Semantic colors → muted */
+  --muted-foreground: var(
+    --neutral-600
+  ); /* Light theme → Semantic colors → muted-foreground */
+  --accent-primary: var(
+    --yellow-300
+  ); /* Light theme → Semantic colors → accent-primary */
+  --accent-primary-hover: var(
+    --yellow-400
+  ); /* Light theme → Semantic colors → accent-primary-hover */
+  --accent-secondary: var(
+    --violet-500
+  ); /* Light theme → Semantic colors → accent-secondary */
+  --accent-secondary-active: var(
+    --violet-400
+  ); /* Light theme → Semantic colors → accent-secondary-active */
+  --accent-tertiary: var(
+    --neutral-900
+  ); /* Light theme → Semantic colors → accent-tertiary */
+  --accent-quaternary: var(
+    --orange-600
+  ); /* Light theme → Semantic colors → accent-quaternary */
+  --accent-quinary: var(
+    --pink-600
+  ); /* Light theme → Semantic colors → accent-quinary */
+  --accent-senary: var(
+    --olive-olive-600
+  ); /* Light theme → Semantic colors → accent-senary */
+  --accent-senary-hover: var(
+    --olive-olive-500
+  ); /* Light theme → Semantic colors → accent-senary-hover */
+  --accent-septenary: var(
+    --blue-600
+  ); /* Light theme → Semantic colors → accent-septenary */
+  --accent-foreground: var(
+    --neutral-900
+  ); /* Light theme → Semantic colors → accent-foreground */
+  --destructive-foreground: var(
+    --red-500
+  ); /* Light theme → Semantic colors → destructive-foreground */
+  --destructive-background: var(
+    --red-100
+  ); /* Light theme → Semantic colors → destructive-background */
+  --border-hard: var(
+    --neutral-900
+  ); /* Light theme → Semantic colors → border-hard */
+  --border-soft: var(
+    --neutral-700
+  ); /* Light theme → Semantic colors → border-soft */
+  --destructive-border: var(
+    --red-500
+  ); /* Light theme → Semantic colors → destructive-border */
+  --ring: var(--neutral-300); /* Light theme → Semantic colors → ring */
+  --ring-error: var(--red-300); /* Light theme → Semantic colors → ring-error */
+  --input: var(--neutral-600); /* Light theme → Semantic colors → input */
 }
 /* Colors → Dark theme → Semantic colors */
 [data-theme="dark"] {
-    --background: var(--neutral-900); /* Dark theme → Semantic colors → background */
-    --foreground: var(--neutral-50); /* Dark theme → Semantic colors → foreground */
-    --surface: var(--neutral-800); /* Dark theme → Semantic colors → surface */
-    --surface-foreground: var(--neutral-100); /* Dark theme → Semantic colors → surface-foreground */
-    --primary: var(--neutral-100); /* Dark theme → Semantic colors → primary */
-    --primary-hover: var(--neutral-200); /* Dark theme → Semantic colors → primary-hover */
-    --primary-foreground: var(--neutral-900); /* Dark theme → Semantic colors → primary-foreground */
-    --secondary: var(--neutral-800); /* Dark theme → Semantic colors → secondary */
-    --secondary-hover: var(--neutral-700); /* Dark theme → Semantic colors → secondary-hover */
-    --secondary-foreground: var(--neutral-50); /* Dark theme → Semantic colors → secondary-foreground */
-    --outline: var(--neutral-700); /* Dark theme → Semantic colors → outline */
-    --ghost-hover: var(--neutral-800); /* Dark theme → Semantic colors → ghost-hover */
-    --ghost-foreground: var(--neutral-50); /* Dark theme → Semantic colors → ghost-foreground */
-    --muted: var(--neutral-800); /* Dark theme → Semantic colors → muted */
-    --muted-foreground: var(--neutral-400); /* Dark theme → Semantic colors → muted-foreground */
-    --accent-primary: var(--yellow-400); /* Dark theme → Semantic colors → accent-primary */
-    --accent-primary-hover: var(--yellow-300); /* Dark theme → Semantic colors → accent-primary-hover */
-    --accent-secondary: var(--violet-400); /* Dark theme → Semantic colors → accent-secondary */
-    --accent-secondary-active: var(--violet-500); /* Dark theme → Semantic colors → accent-secondary-active */
-    --accent-tertiary: var(--neutral-50); /* Dark theme → Semantic colors → accent-tertiary */
-    --accent-quaternary: var(--orange-400); /* Dark theme → Semantic colors → accent-quaternary */
-    --accent-quinary: var(--pink-400); /* Dark theme → Semantic colors → accent-quinary */
-    --accent-senary: var(--olive-olive-400); /* Dark theme → Semantic colors → accent-senary */
-    --accent-senary-hover: var(--olive-olive-300); /* Dark theme → Semantic colors → accent-senary-hover */
-    --accent-septenary: var(--blue-400); /* Dark theme → Semantic colors → accent-septenary */
-    --accent-foreground: var(--neutral-50); /* Dark theme → Semantic colors → accent-foreground */
-    --destructive-foreground: var(--red-300); /* Dark theme → Semantic colors → destructive-foreground */
-    --destructive-background: var(--red-900); /* Dark theme → Semantic colors → destructive-background */
-    --border-hard: var(--neutral-200); /* Dark theme → Semantic colors → border-hard */
-    --border-soft: var(--neutral-800); /* Dark theme → Semantic colors → border-soft */
-    --destructive-border: var(--red-700); /* Dark theme → Semantic colors → destructive-border */
-    --ring: var(--neutral-500); /* Dark theme → Semantic colors → ring */
-    --ring-error: var(--red-500); /* Dark theme → Semantic colors → ring-error */
-    --input: var(--neutral-700); /* Dark theme → Semantic colors → input */
+  --background: var(
+    --neutral-900
+  ); /* Dark theme → Semantic colors → background */
+  --foreground: var(
+    --neutral-50
+  ); /* Dark theme → Semantic colors → foreground */
+  --surface: var(--neutral-800); /* Dark theme → Semantic colors → surface */
+  --surface-foreground: var(
+    --neutral-100
+  ); /* Dark theme → Semantic colors → surface-foreground */
+  --primary: var(--neutral-100); /* Dark theme → Semantic colors → primary */
+  --primary-hover: var(
+    --neutral-200
+  ); /* Dark theme → Semantic colors → primary-hover */
+  --primary-foreground: var(
+    --neutral-900
+  ); /* Dark theme → Semantic colors → primary-foreground */
+  --secondary: var(
+    --neutral-800
+  ); /* Dark theme → Semantic colors → secondary */
+  --secondary-hover: var(
+    --neutral-700
+  ); /* Dark theme → Semantic colors → secondary-hover */
+  --secondary-foreground: var(
+    --neutral-50
+  ); /* Dark theme → Semantic colors → secondary-foreground */
+  --outline: var(--neutral-700); /* Dark theme → Semantic colors → outline */
+  --ghost-hover: var(
+    --neutral-800
+  ); /* Dark theme → Semantic colors → ghost-hover */
+  --ghost-foreground: var(
+    --neutral-50
+  ); /* Dark theme → Semantic colors → ghost-foreground */
+  --muted: var(--neutral-800); /* Dark theme → Semantic colors → muted */
+  --muted-foreground: var(
+    --neutral-400
+  ); /* Dark theme → Semantic colors → muted-foreground */
+  --accent-primary: var(
+    --yellow-400
+  ); /* Dark theme → Semantic colors → accent-primary */
+  --accent-primary-hover: var(
+    --yellow-300
+  ); /* Dark theme → Semantic colors → accent-primary-hover */
+  --accent-secondary: var(
+    --violet-400
+  ); /* Dark theme → Semantic colors → accent-secondary */
+  --accent-secondary-active: var(
+    --violet-500
+  ); /* Dark theme → Semantic colors → accent-secondary-active */
+  --accent-tertiary: var(
+    --neutral-50
+  ); /* Dark theme → Semantic colors → accent-tertiary */
+  --accent-quaternary: var(
+    --orange-400
+  ); /* Dark theme → Semantic colors → accent-quaternary */
+  --accent-quinary: var(
+    --pink-400
+  ); /* Dark theme → Semantic colors → accent-quinary */
+  --accent-senary: var(
+    --olive-olive-400
+  ); /* Dark theme → Semantic colors → accent-senary */
+  --accent-senary-hover: var(
+    --olive-olive-300
+  ); /* Dark theme → Semantic colors → accent-senary-hover */
+  --accent-septenary: var(
+    --blue-400
+  ); /* Dark theme → Semantic colors → accent-septenary */
+  --accent-foreground: var(
+    --neutral-50
+  ); /* Dark theme → Semantic colors → accent-foreground */
+  --destructive-foreground: var(
+    --red-300
+  ); /* Dark theme → Semantic colors → destructive-foreground */
+  --destructive-background: var(
+    --red-900
+  ); /* Dark theme → Semantic colors → destructive-background */
+  --border-hard: var(
+    --neutral-200
+  ); /* Dark theme → Semantic colors → border-hard */
+  --border-soft: var(
+    --neutral-800
+  ); /* Dark theme → Semantic colors → border-soft */
+  --destructive-border: var(
+    --red-700
+  ); /* Dark theme → Semantic colors → destructive-border */
+  --ring: var(--neutral-500); /* Dark theme → Semantic colors → ring */
+  --ring-error: var(--red-500); /* Dark theme → Semantic colors → ring-error */
+  --input: var(--neutral-700); /* Dark theme → Semantic colors → input */
 }
 
 /* Typography: font families */
 :root {
-    --font-family: "Nunito", sans-serif;
-    --second-family: "Inter", sans-serif;
-    /* Typography → Pixelify Sans */
-    --font-family-pixelify: "Pixelify Sans", sans-serif;
+  --font-family: "Nunito", sans-serif;
+  --second-family: "Inter", sans-serif;
+  /* Typography → Pixelify Sans */
+  --font-family-pixelify: "Pixelify Sans", sans-serif;
 }
 /* Typography → desktop */
 :root {
-    /* Typography → Display → Nunito, Bold, 170/170, 0% */
-    --font-size-display: 170px;
-    --line-height-display: 170px;
-    --font-weight-display: 700;
-    --letter-spacing-display: 0em;
+  /* Typography → Display → Nunito, Bold, 170/170, 0% */
+  --font-size-display: 170px;
+  --line-height-display: 170px;
+  --font-weight-display: 700;
+  --letter-spacing-display: 0em;
 
-    /* Typography → Display → Pixelify Sans, Medium, 194/172, 0% */
-    --font-size-display-pixelify: 194px;
-    --line-height-display-pixelify: 172px;
-    --font-weight-display-pixelify: 500;
-    --letter-spacing-display-pixelify: 0em;
+  /* Typography → Display → Pixelify Sans, Medium, 194/172, 0% */
+  --font-size-display-pixelify: 194px;
+  --line-height-display-pixelify: 172px;
+  --font-weight-display-pixelify: 500;
+  --letter-spacing-display-pixelify: 0em;
 
-    /* Typography → heading-2xl → Nunito, ExtraBold, 96/96, 0% */
-    --font-size-heading-2xl: 96px;
-    --line-height-heading-2xl: 96px;
-    --font-weight-heading-2xl: 800;
-    --letter-spacing-heading-2xl: 0em;
+  /* Typography → heading-2xl → Nunito, ExtraBold, 96/96, 0% */
+  --font-size-heading-2xl: 96px;
+  --line-height-heading-2xl: 96px;
+  --font-weight-heading-2xl: 800;
+  --letter-spacing-heading-2xl: 0em;
 
-    /* Typography → heading-xl → Nunito, ExtraBold, 80/82, 0% */
-    --font-size-heading-xl: 80px;
-    --line-height-heading-xl: 82px;
-    --font-weight-heading-xl: 800;
-    --letter-spacing-heading-xl: 0em;
+  /* Typography → heading-xl → Nunito, ExtraBold, 80/82, 0% */
+  --font-size-heading-xl: 80px;
+  --line-height-heading-xl: 82px;
+  --font-weight-heading-xl: 800;
+  --letter-spacing-heading-xl: 0em;
 
-    /* Typography → heading-xl → Pixelify Sans, Bold, 82/82, 0% */
-    --font-size-heading-xl-pixelify: 82px;
-    --line-height-heading-xl-pixelify: 82px;
-    --font-weight-heading-xl-pixelify: 700;
-    --letter-spacing-heading-xl-pixelify: 0em;
+  /* Typography → heading-xl → Pixelify Sans, Bold, 82/82, 0% */
+  --font-size-heading-xl-pixelify: 82px;
+  --line-height-heading-xl-pixelify: 82px;
+  --font-weight-heading-xl-pixelify: 700;
+  --letter-spacing-heading-xl-pixelify: 0em;
 
-    /* Typography → heading-lg → Nunito, Bold, 60/68, 0% */
-    --font-size-heading-lg: 60px;
-    --line-height-heading-lg: 68px;
-    --font-weight-heading-lg: 700;
-    --letter-spacing-heading-lg: 0em;
+  /* Typography → heading-lg → Nunito, Bold, 60/68, 0% */
+  --font-size-heading-lg: 60px;
+  --line-height-heading-lg: 68px;
+  --font-weight-heading-lg: 700;
+  --letter-spacing-heading-lg: 0em;
 
-    /* Typography → heading-md → Nunito, Bold, 48/48, -3% */
-    --font-size-heading-md: 48px;
-    --line-height-heading-md: 48px;
-    --font-weight-heading-md: 700;
-    --letter-spacing-heading-md: -0.03em;
+  /* Typography → heading-md → Nunito, Bold, 48/48, -3% */
+  --font-size-heading-md: 48px;
+  --line-height-heading-md: 48px;
+  --font-weight-heading-md: 700;
+  --letter-spacing-heading-md: -0.03em;
 
-    /* Typography → title-lg → Nunito, Bold, 32/40, 0% */
-    --font-size-title-lg: 32px;
-    --line-height-title-lg: 40px;
-    --font-weight-title-lg: 700;
-    --letter-spacing-title-lg: 0em;
+  /* Typography → title-lg → Nunito, Bold, 32/40, 0% */
+  --font-size-title-lg: 32px;
+  --line-height-title-lg: 40px;
+  --font-weight-title-lg: 700;
+  --letter-spacing-title-lg: 0em;
 
-/* Typography → title-md → Nunito, Bold, 24/32, 0.5% */
-    --font-size-title-md: 24px;
-    --line-height-title-md: 32px;
-    --font-weight-title-md: 700;
-    --letter-spacing-title-md: 0.005em;
+  /* Typography → title-md → Nunito, Bold, 24/32, 0.5% */
+  --font-size-title-md: 24px;
+  --line-height-title-md: 32px;
+  --font-weight-title-md: 700;
+  --letter-spacing-title-md: 0.005em;
 
-    /* Typography → body-lg → Nunito, Medium, 24/32, 0.5% */
-    --font-size-body-lg: 24px;
-    --line-height-body-lg: 32px;
-    --font-weight-body-lg: 500;
-    --letter-spacing-body-lg: 0.005em;
+  /* Typography → body-lg → Nunito, Medium, 24/32, 0.5% */
+  --font-size-body-lg: 24px;
+  --line-height-body-lg: 32px;
+  --font-weight-body-lg: 500;
+  --letter-spacing-body-lg: 0.005em;
 
-    /* Typography → body-md → Nunito, Medium, 18/26, 0.5% */
-    --font-size-body-md: 18px;
-    --line-height-body-md: 26px;
-    --font-weight-body-md: 500;
-    --letter-spacing-body-md: 0.005em;
+  /* Typography → body-md → Nunito, Medium, 18/26, 0.5% */
+  --font-size-body-md: 18px;
+  --line-height-body-md: 26px;
+  --font-weight-body-md: 500;
+  --letter-spacing-body-md: 0.005em;
 
-    /* Typography → body-sm → Nunito, Medium, 16/24, 0.5% */
-    --font-size-body-sm: 16px;
-    --line-height-body-sm: 24px;
-    --font-weight-body-sm: 500;
-    --letter-spacing-body-sm: 0.005em;
-    /* Typography → link → Nunito, Medium, 16/24, 0.5% */
-    --font-size-link: 16px;
-    --line-height-link: 24px;
-    --font-weight-link: 500;
-    --letter-spacing-link: 0.005em;
+  /* Typography → body-sm → Nunito, Medium, 16/24, 0.5% */
+  --font-size-body-sm: 16px;
+  --line-height-body-sm: 24px;
+  --font-weight-body-sm: 500;
+  --letter-spacing-body-sm: 0.005em;
+  /* Typography → link → Nunito, Medium, 16/24, 0.5% */
+  --font-size-link: 16px;
+  --line-height-link: 24px;
+  --font-weight-link: 500;
+  --letter-spacing-link: 0.005em;
 
-    /* Typography → caption → Nunito, Medium, 14/22, 0.5% */
-    --font-size-caption: 14px;
-    --line-height-caption: 22px;
-    --font-weight-caption: 500;
-    --letter-spacing-caption: 0.005em;
+  /* Typography → caption → Nunito, Medium, 14/22, 0.5% */
+  --font-size-caption: 14px;
+  --line-height-caption: 22px;
+  --font-weight-caption: 500;
+  --letter-spacing-caption: 0.005em;
 }
 
 /* Typography → mobile */
 :root {
-    /* Typography mobile → Display → Nunito, Bold, 56/56, 0% */
-    --font-size-display-mobile: 56px;
-    --line-height-display-mobile: 56px;
-    --font-weight-display-mobile: 700;
-    --letter-spacing-display-mobile: 0em;
+  /* Typography mobile → Display → Nunito, Bold, 56/56, 0% */
+  --font-size-display-mobile: 56px;
+  --line-height-display-mobile: 56px;
+  --font-weight-display-mobile: 700;
+  --letter-spacing-display-mobile: 0em;
 
-    /* Typography mobile → Display → Pixelify Sans, Medium, 64/56, 0% */
-    --font-size-display-mobile-pixelify: 64px;
-    --line-height-display-mobile-pixelify: 56px;
-    --font-weight-display-mobile-pixelify: 500;
-    --letter-spacing-display-mobile-pixelify: 0em;
+  /* Typography mobile → Display → Pixelify Sans, Medium, 64/56, 0% */
+  --font-size-display-mobile-pixelify: 64px;
+  --line-height-display-mobile-pixelify: 56px;
+  --font-weight-display-mobile-pixelify: 500;
+  --letter-spacing-display-mobile-pixelify: 0em;
 
-    /* Typography mobile → heading-2xl → Nunito, ExtraBold, 36/36, 0% */
-    --font-size-heading-2xl-mobile: 36px;
-    --line-height-heading-2xl-mobile: 36px;
-    --font-weight-heading-2xl-mobile: 800;
-    --letter-spacing-heading-2xl-mobile: 0em;
+  /* Typography mobile → heading-2xl → Nunito, ExtraBold, 36/36, 0% */
+  --font-size-heading-2xl-mobile: 36px;
+  --line-height-heading-2xl-mobile: 36px;
+  --font-weight-heading-2xl-mobile: 800;
+  --letter-spacing-heading-2xl-mobile: 0em;
 
-    /* Typography mobile → heading-xl → Nunito, ExtraBold, 64/64, 0% */
-    --font-size-heading-xl-mobile: 64px;
-    --line-height-heading-xl-mobile: 64px;
-    --font-weight-heading-xl-mobile: 800;
-    --letter-spacing-heading-xl-mobile: 0em;
+  /* Typography mobile → heading-xl → Nunito, ExtraBold, 64/64, 0% */
+  --font-size-heading-xl-mobile: 64px;
+  --line-height-heading-xl-mobile: 64px;
+  --font-weight-heading-xl-mobile: 800;
+  --letter-spacing-heading-xl-mobile: 0em;
 
-    /* Typography mobile → heading-xl → Pixelify Sans, Bold, 68/64, 0% */
-    --font-size-heading-xl-mobile-pixelify: 68px;
-    --line-height-heading-xl-mobile-pixelify: 64px;
-    --font-weight-heading-xl-mobile-pixelify: 700;
-    --letter-spacing-heading-xl-mobile-pixelify: 0em;
+  /* Typography mobile → heading-xl → Pixelify Sans, Bold, 68/64, 0% */
+  --font-size-heading-xl-mobile-pixelify: 68px;
+  --line-height-heading-xl-mobile-pixelify: 64px;
+  --font-weight-heading-xl-mobile-pixelify: 700;
+  --letter-spacing-heading-xl-mobile-pixelify: 0em;
+}
+
+:root {
+  /* Spacing — шкала отступов */
+  --space4: 4px;
+  --space8: 8px;
+  --space16: 16px;
+  --space24: 24px;
+  --space32: 32px;
+  --space40: 40px;
+  --space48: 48px;
+  --space56: 56px;
+  --space64: 64px;
+  --space72: 72px;
+  --space80: 80px;
+  --space88: 88px;
+  --space96: 96px;
+
+  /* Border radius — скругления */
+  --radius4: 4px;
+  --radius8: 8px;
+  --radius12: 12px;
+  --radius16: 16px;
+  --radius20: 20px;
+  --radius24: 24px;
+  --radius28: 28px;
+  --radius32: 32px;
+
+  /* Полное скругление */
+  --radius-full: 9999px;
+
+  /* Shadows — тень карточки */
+  --shadow-card: 0 4px 8px 0 rgba(0, 0, 0, 0.11);
+
+  /* Borders — ширина и стиль границы */
+  --border-width: 1px;
+  --border-style: solid;
+
+  /* Borders — жёсткая граница с цветом из Semantic colors */
+  --border-hard-line: var(--border-width) var(--border-style) var(--border-hard);
 }
