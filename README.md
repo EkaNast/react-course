@@ -78,4 +78,9 @@ export default defineConfig([
 
 - [Расчёт](https://www.figma.com/design/8LwC5T3jijvT7ZnE1gLZw8/Juniors-Bootcamp-UI-kit-Copy?node-id=40001233-9251)
 
+## Запуск проекта
+
+1. Установить зависимости — `npm install`.
+2. Запустить проект — `npm run dev`.
+3. Открыть адрес Local в браузере.
 ```
