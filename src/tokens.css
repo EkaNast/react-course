@@ -434,6 +434,7 @@
   /* Spacing — шкала отступов */
   --space4: 4px;
   --space8: 8px;
+  --space12: 12px;
   --space16: 16px;
   --space24: 24px;
   --space32: 32px;
@@ -459,8 +460,24 @@
   /* Полное скругление */
   --radius-full: 9999px;
 
+  /* Button heights — значения из Figma */
+  --button-height-large: 52px;
+  --button-height-regular: 40px;
+  --button-height-small: 32px;
+
+  /* Input heights — значения из Figma */
+  --input-height-large: 52px;
+  --input-height-regular: 40px;
+  --input-height-small: 32px;
+
+  /* Input disabled opacity — значение из Figma */
+  --input-disabled-opacity: 0.4;
+
   /* Shadows — тень карточки */
   --shadow-card: 0 4px 8px 0 rgba(0, 0, 0, 0.11);
+
+  /* Shadows — тень поля ввода */
+  --shadow-input: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
 
   /* Borders — ширина и стиль границы */
   --border-width: 1px;
