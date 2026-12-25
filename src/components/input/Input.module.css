@@ -1,0 +1,67 @@
+.input {
+  box-sizing: border-box;
+  width: 100%;
+  border: var(--border-width) var(--border-style) var(--input);
+  border-radius: var(--radius-full);
+  padding: var(--space12) var(--space16);
+  background-color: var(--primary-foreground);
+  box-shadow: var(--shadow-input);
+  height: var(--input-height-large);
+}
+
+.regular {
+  height: var(--input-height-regular);
+}
+
+.small {
+  height: var(--input-height-small);
+}
+
+.empty.regular {
+  padding: var(--space8) var(--space16);
+}
+.root {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.label {
+  align-self: flex-start;
+}
+
+.input:focus-visible,
+.input.focus {
+  border-color: var(--border-soft);
+  box-shadow: 0 0 0 3px var(--ring);
+}
+
+.input.error {
+  border-color: var(--destructive-border);
+  box-shadow: none;
+}
+
+.input.errorFocus {
+  border-color: var(--destructive-border);
+  box-shadow: 0 0 0 3px var(--ring-error);
+}
+
+.input:disabled {
+  border-color: var(--input);
+  box-shadow: none;
+  opacity: var(--input-disabled-opacity);
+}
+
+.input.regular.focus,
+.input.regular.error,
+.input.regular.errorFocus,
+.input:disabled.regular {
+  padding: var(--space8) var(--space16);
+}
+
+.input.small.focus,
+.input.small.error,
+.input.small.errorFocus,
+.input:disabled.small {
+  padding: var(--space4) var(--space12);
+}
