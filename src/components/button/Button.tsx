@@ -1,12 +1,12 @@
-import type { ReactNode } from "react";
 import styles from "./Button.module.css";
+import type { ComponentPropsWithoutRef, ReactNode } from "react";
 
-type ButtonProps = {
+export type ButtonProps = ComponentPropsWithoutRef<"button"> & {
   children: ReactNode;
   variant?: "primary" | "secondary" | "outline" | "ghost";
   size?: "large" | "regular" | "small";
-  type?: "button" | "submit" | "reset";
-  disabled?: boolean;
+  leftIcon?: ReactNode;
+  rightIcon?: ReactNode;
 };
 
 export function Button({
@@ -14,17 +14,25 @@ export function Button({
   variant = "primary",
   size = "large",
   type = "button",
-  disabled,
+  leftIcon,
+  rightIcon,
+  className,
+  ...rest
 }: ButtonProps) {
-  const sizeClass = size === "large" ? "" : styles[size];
-
-  return (
-    <button
-      className={`${styles.root} ${styles[variant]} ${sizeClass}`}
-      type={type}
-      disabled={disabled}
-    >
+   const classes = [
+    styles.root,
+    styles[variant],
+    size !== "large" && styles[size],
+    className,
+  ]
+    .filter(Boolean)
+    .join(" ");
+    
+    return (
+    <button className={classes} type={type} {...rest}>
+      {leftIcon}
       {children}
+      {rightIcon}
     </button>
   );
 }
