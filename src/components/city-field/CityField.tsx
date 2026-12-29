@@ -2,7 +2,7 @@ import { useId } from "react";
 import type { ReactNode } from "react";
 import styles from "./CityField.module.css";
 
-type CityFieldProps = {
+export type CityFieldProps = {
   label: string;
   city: string;
   suggestions: string[];
@@ -37,14 +37,23 @@ export function CityField({
         className={styles.select}
         onClick={onOpen}
         aria-labelledby={`${labelId} ${cityId}`}
+        title={city}
         disabled={disabled}
       >
-        {leftIcon}
+        {leftIcon && (
+        <span className={styles.icon} aria-hidden="true">
+          {leftIcon}
+        </span>
+        )}
         <span id={cityId} className={styles.city}>
           {city}
         </span>
-        {rightIcon}
-      </button>
+        {rightIcon && (
+        <span className={styles.icon} aria-hidden="true">
+          {rightIcon}
+        </span>
+        )}
+            </button>
 
       <div className={styles.suggestions}>
         {suggestions.map((suggestion) => (

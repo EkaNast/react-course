@@ -1,15 +1,15 @@
 import type { ReactNode } from "react";
 import styles from "./TariffCard.module.css";
 
-type TariffCardProps = {
+export type TariffCardProps = {
   title: string;
   price: string;
   duration: string;
   icon: ReactNode;
-  //name: string;
-  //value: string;
-  //checked: boolean;
-  //onChange: () => void;
+  name: string;
+  value: string;
+  checked: boolean;
+  onChange: (value: string) => void;
 };
 
 export function TariffCard({
@@ -17,9 +17,21 @@ export function TariffCard({
   price,
   duration,
   icon,
+  name,
+  value,
+  checked,
+  onChange
 }: TariffCardProps) {
   return (
-    <div className={styles.root}>
+      <label className={[styles.root, checked && styles.selected].filter(Boolean).join(" ")}>
+      <input
+        className={styles.radio}
+        type="radio"
+        name={name}
+        value={value}
+        checked={checked}
+        onChange={() => onChange(value)}
+      />
       <span className={styles.top}>
         <span className={styles.icon} aria-hidden="true">
           {icon}
@@ -44,6 +56,6 @@ export function TariffCard({
       </span>
 
       <span className={styles.duration}>{duration}</span>
-    </div>
+    </label>
   );
 }

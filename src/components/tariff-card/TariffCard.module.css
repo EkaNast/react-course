@@ -7,8 +7,23 @@
   padding: var(--space16);
   border: var(--border-hard-line);
   border-radius: var(--radius24);
+  position: relative;
+  cursor: pointer;
+}
+.radio {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
 }
 
+.selected {
+  border-color: var(--accent-secondary);
+  box-shadow: -2px 2px 0 0 var(--accent-secondary);
+}
+
+.root:has(.radio:focus-visible) {
+  box-shadow: 0 0 0 3px var(--ring);
+}
 .top {
   display: flex;
   align-items: center;

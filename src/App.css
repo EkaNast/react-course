@@ -188,3 +188,9 @@
   flex-direction: column;
   gap: var(--space8);
 }
+.demo {
+  box-sizing: border-box;
+  width: 328px;
+  max-width: 100%;
+  margin-inline: auto;
+}

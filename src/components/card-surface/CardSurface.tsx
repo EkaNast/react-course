@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import styles from "./CardSurface.module.css";
 
-type CardSurfaceProps = {
+export type CardSurfaceProps = {
   children: ReactNode;
 };
 

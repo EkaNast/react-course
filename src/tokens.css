@@ -429,19 +429,7 @@
   --font-weight-heading-xl-mobile-pixelify: 700;
   --letter-spacing-heading-xl-mobile-pixelify: 0em;
 }
-:root {
-  /* Button typography — значения из Figma */
-  --line-height-button: 21px;
-}
-:root {
-  /* Input typography — значения из Figma */
-  --input-font-size-large: 24px;
-  --input-font-size-regular: 20px;
-  --input-font-size-small: 18px;
-  --input-line-height: 24px;
-  --input-font-weight: 400;
-  --input-letter-spacing: 0.005em;
-}
+
 :root {
   /* Spacing — шкала отступов */
   --space4: 4px;
@@ -477,10 +465,21 @@
   --button-height-regular: 40px;
   --button-height-small: 32px;
 
+  /* Button typography — значения из Figma */
+  --line-height-button: 21px;
+
   /* Input heights — значения из Figma */
   --input-height-large: 52px;
   --input-height-regular: 40px;
   --input-height-small: 32px;
+
+  /* Input typography — значения из Figma */
+  --input-font-size-large: 24px;
+  --input-font-size-regular: 20px;
+  --input-font-size-small: 18px;
+  --input-line-height: 24px;
+  --input-font-weight: 400;
+  --input-letter-spacing: 0.005em;
 
   /* Input disabled opacity — значение из Figma */
   --input-disabled-opacity: 0.4;
