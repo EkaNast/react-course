@@ -1,40 +1,45 @@
 import { useId } from "react";
+import type { ComponentPropsWithoutRef } from "react";
 import styles from "./Input.module.css";
 
-type InputProps = {
-  label: string;
-  placeholder?: string;
-  disabled?: boolean;
+export type InputProps = Omit<ComponentPropsWithoutRef<"input">, "size"> & {
+  label?: string;
   size?: "large" | "regular" | "small";
-  state?: "empty" | "placeholder" | "value" | "focus" | "error" | "errorFocus";
-  defaultValue?: string;
+  error?: boolean;
 };
 
 export function Input({
   label,
-  placeholder,
-  disabled,
   size = "large",
-  state = "empty",
-  defaultValue
-
+  error,
+  className,
+  ...rest
 }: InputProps) {
   const id = useId();
-  const sizeClass = size === "large" ? "" : styles[size];
-  const stateClass = state === "placeholder" || state === "value" ? "" : styles[state];
+  const isEmpty =
+    !rest.placeholder && (rest.value ?? rest.defaultValue ?? "") === "";
 
   return (
     <div className={styles.root}>
-      <label className={styles.label} htmlFor={id}>
-        {label}
-        
-      </label>
+      {label && (
+        <label className={styles.label} htmlFor={id}>
+          {label}
+        </label>
+      )}
+
       <input
-      className={`${styles.input} ${sizeClass} ${stateClass}`}
+        {...rest}
         id={id}
-        placeholder={placeholder}
-        disabled={disabled}
-        defaultValue={defaultValue}
+        className={[
+          styles.input,
+          size !== "large" && styles[size],
+          size === "regular" && isEmpty && styles.empty,
+          error && styles.error,
+          className,
+        ]
+          .filter(Boolean)
+          .join(" ")}
+        aria-invalid={error ? true : rest["aria-invalid"]}
       />
     </div>
   );

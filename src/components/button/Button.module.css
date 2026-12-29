@@ -8,6 +8,11 @@
   border: none;
   box-sizing: border-box;
   height: var(--button-height-large);
+  font-family: var(--font-family);
+  font-size: var(--font-size-caption);
+  line-height: var(--line-height-button);
+  font-weight: var(--font-weight-caption);
+  letter-spacing: var(--letter-spacing-caption);
 }
 
 .regular {
@@ -65,7 +70,7 @@
 }
 
 .outline:disabled {
-  background-color: var(--secondary);
+  background-color: var(--outline);
   border-color: var(--border-hard);
   opacity: 0.2;
 }
